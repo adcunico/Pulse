@@ -1,0 +1,1 @@
+Next steps for you: Create a Supabase project, run the 3 migrations, set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY in .env.local, and deploy the edge functions with supabase functions deploy.

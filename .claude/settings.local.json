@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\aline\\\\Desktop\\\\Pulse\" ; Get-ChildItem \"_tmp_pulse\" -Force | ForEach-Object { Move-Item $_.FullName \"C:\\\\Users\\\\aline\\\\Desktop\\\\Pulse\\\\\" -Force } ; Remove-Item \"_tmp_pulse\" -Force -Recurse 2>&1; Get-ChildItem -Force | Select-Object Name)",
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\aline\\\\Desktop\\\\Pulse\\\\supabase\\\\migrations\" -Force)",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
